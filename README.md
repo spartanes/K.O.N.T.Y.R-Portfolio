@@ -1,5 +1,13 @@
 # K.O.N.T.Y.R.
 
+## 🎮 Gameplay Demonstration
+
+[![K.O.N.T.Y.R. Gameplay](https://img.youtube.com/vi/zf0U6KXoShE/hqdefault.jpg)](https://youtu.be/zf0U6KXoShE)
+
+[Watch Gameplay Demo on YouTube](https://youtu.be/zf0U6KXoShE)
+
+---
+
 First-person sci-fi horror prototype by Yaroslav Ihnatiev · Unreal Engine 5.7 · C++ and Blueprints
 
 A laboratory archive sends the player into a contaminated zone to recover a document. The flashlight helps the player see in the dark, but shining it at the enemy changes how the pursuit unfolds.
